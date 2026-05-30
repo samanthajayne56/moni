@@ -1,50 +1,26 @@
-# Welcome to your Expo app 👋
+# Moni
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Moni is a mobile-first AI finance workspace for small business owners. It helps users understand cash flow, review business activity, and ask an AI-style advisor for guidance before making financial decisions.
 
-## Get started
+This repository is an Expo Router prototype with polished static screens, local settings state, and preview data. No live bank, accounting, invoice, or AI provider is connected yet.
 
-1. Install dependencies
+## Features
 
-   ```bash
-   npm install
-   ```
+- Guided onboarding and preview account setup
+- Business profile and goal selection flow
+- Personalized dashboard greeting and business overview
+- Total balance, income, expenses, and profit summary cards
+- Ask Moni screen with suggested finance prompts and chat input
+- Cash-flow forecasting feature preview with scenario-planning copy
+- AI-generated recommendation feed for cash flow, tax, expenses, invoices, revenue, and subscriptions
+- Transaction activity screen with filters, source labels, and review states
+- Account settings for profile, business details, notification toggles, connected data, and security actions
+- Shared Moni UI components for colors, mascot artwork, charts, bottom navigation, and buttons
 
-2. Start the app
+## Tech Stack
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- [Expo](https://expo.dev/)
+- [Expo Router](https://docs.expo.dev/router/introduction/)
+- React Native
+- TypeScript
+- `@expo/vector-icons` / Ionicons
