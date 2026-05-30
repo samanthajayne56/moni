@@ -24,3 +24,9 @@ This repository is an Expo Router prototype with polished static screens, local 
 - React Native
 - TypeScript
 - `@expo/vector-icons` / Ionicons
+
+## License
+
+All rights reserved. This source code is available for viewing and evaluation
+only. Reuse, modification, redistribution, or production use requires prior
+written permission. See [LICENSE](LICENSE) for details.
